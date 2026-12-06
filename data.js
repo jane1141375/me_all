@@ -53,8 +53,8 @@ const ENTRIES = [
     role: "WebAR 生態導覽企劃與開發",
     period: "大二・智慧互動設計實務",
     status: "done",
-    summary: "針對苗栗飛牛牧場遊客白天難以親眼看見夜行動物的痛點，結合 WebAR 擴增實境與生態教育，打造免下載 App 的手機互動導覽體驗，掃描解說牌即可觀看 3D 夜行動物模型並進行生態問答。",
-    highlights: ["走訪飛牛牧場，分析場域需求並規劃互動", "AI 輔助建模，開發 Animal Quiz", "並參與靜宜大學數位人文智慧領航計畫學習社群成果"],
+    summary: "從實地走訪苗栗飛牛牧場、觀察遊客需求出發，構思結合 WebAR 的夜行動物生態導覽。個人負責 3D 建模與 Lens Studio 互動開發；面對從零開始的技術門檻，透過與 Gemini 逐步協作拆解步驟、實作與除錯，並在最後遇到檔案過大無法發布的瓶頸時，嘗試多種模型與素材壓縮方法成功上線，大幅提升了問題解決能力與耐心。",
+    highlights: ["實地走訪飛牛牧場觀察場域痛點，將生態導覽構想轉化為 3D 建模與 WebAR 互動設計", "面對 Lens Studio 開發門檻，善用 Gemini 協作逐步建立互動邏輯與生態問答功能", "克服 WebAR 檔案過大無法發布的瓶頸，運用多種壓縮策略優化資源，培養技術排查能力與耐心"],
     tags: ["數位人文跨域學習社群｜WebAR 生態導覽", "WebAR", "Snapchat Lens Studio", "3D 建模", "生態教育", "跨域協作"],
     links: [
       { label: "體驗 WebAR 成品(手機)", url: "https://lens.snap.com/experience/9e3c592e-963d-4ece-ac8d-d09bd701ecc7" },
@@ -69,10 +69,13 @@ const ENTRIES = [
     role: "網頁設計與開發",
     period: "大一下・進階程式設計",
     status: "done",
-    summary: "大一進階程式設計課的網頁作品，已公開上線，可直接瀏覽。",
-    highlights: ["已發布於 GitHub Pages"],
-    tags: ["HTML", "CSS", "JavaScript"],
-    links: [{ label: "開啟作品", url: "https://jane1141375.github.io/114-2-dog/" }]
+    summary: "結合 Teachable Machine 影像辨識與前端網頁設計的互動作品。負責標記「狗」與「其他」影像資料並訓練辨識模型；雖然起初對程式語法不熟悉，但透過與組員分工並持續運用 VS Code Copilot 提出具體修改需求、反覆測試與調整，逐步將網頁功能與互動體驗打磨完整。",
+    highlights: ["負責 Teachable Machine 資料標記（狗／其他分類）與影像辨識模型訓練", "透過 VS Code Copilot 進行多輪對話式開發，學會將設計想法轉化為精準的修改指令來優化網頁", "已發布於 GitHub Pages，並整理專題成果簡報"],
+    tags: ["Teachable Machine", "影像辨識", "HTML/CSS/JS", "AI 協作開發"],
+    links: [
+      { label: "開啟作品", url: "https://jane1141375.github.io/114-2-dog/" },
+      { label: "查看簡報", url: "./assets/web-dog-slides.pdf" }
+    ]
   },
   {
     id: "work-factory",
