@@ -57,8 +57,9 @@ const ENTRIES = [
     highlights: ["走訪飛牛牧場，分析場域需求並規劃互動", "AI 輔助建模，開發 Animal Quiz", "並參與靜宜大學數位人文智慧領航計畫學習社群成果"],
     tags: ["數位人文跨域學習社群｜WebAR 生態導覽", "WebAR", "Snapchat Lens Studio", "3D 建模", "生態教育", "跨域協作"],
     links: [
-      { label: "體驗 WebAR 成品", url: "https://lens.snap.com/experience/9e3c592e-963d-4ece-ac8d-d09bd701ecc7" },
-      { label: "查看成果簡報", url: "assets/game-ar-farm-slides.pdf" }
+      { label: "體驗 WebAR 成品(手機)", url: "https://lens.snap.com/experience/9e3c592e-963d-4ece-ac8d-d09bd701ecc7" },
+      { label: "查看成果簡報", url: "assets/game-ar-farm-slides.pdf" },
+      { label: "查看成果報告書", url: "./assets/game-ar-farm-report.pdf" }
     ]
   },
   {
