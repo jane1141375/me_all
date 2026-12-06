@@ -49,14 +49,17 @@ const ENTRIES = [
   {
     id: "game-ar-farm",
     type: "project",
-    title: "飛牛牧場 AR 遊戲",
-    role: "AR 遊戲製作",
+    title: "《夜幕下的訪客》飛牛牧場夜行動物 WebAR 生態導覽系統",
+    role: "WebAR 生態導覽企劃與開發",
     period: "大二・智慧互動設計實務",
-    status: "wip",
-    summary: "以牧場為主題的 AR 互動遊戲，目前製作中。",
-    highlights: ["AR 互動體驗"],
-    tags: ["AR", "互動設計", "遊戲"],
-    links: []
+    status: "done",
+    summary: "針對苗栗飛牛牧場遊客白天難以親眼看見夜行動物的痛點，結合 WebAR 擴增實境與生態教育，打造免下載 App 的手機互動導覽體驗，掃描解說牌即可觀看 3D 夜行動物模型並進行生態問答。",
+    highlights: ["走訪飛牛牧場，分析場域需求並規劃互動", "AI 輔助建模，開發 Animal Quiz", "並參與靜宜大學數位人文智慧領航計畫學習社群成果"],
+    tags: ["數位人文跨域學習社群｜WebAR 生態導覽", "WebAR", "Snapchat Lens Studio", "3D 建模", "生態教育", "跨域協作"],
+    links: [
+      { label: "體驗 WebAR 成品", url: "https://lens.snap.com/experience/9e3c592e-963d-4ece-ac8d-d09bd701ecc7" },
+      { label: "查看成果簡報", url: "assets/game-ar-farm-slides.pdf" }
+    ]
   },
   {
     id: "web-dog",
